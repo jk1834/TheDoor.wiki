@@ -80,20 +80,20 @@ Task Breakdown:
 * Have logout option
 * Take user to the main page
 
-### User Story 1: Send/Accept Friend Requests
+### User Story 1: Follow/Unfollow
 
-As a user, I would like to be able to send and accept friend requests from people. 
+As a user, I would like to be able to follow and unfollow other accounts. 
 * Feature Type: Core
 * Priority: High
 * Risk: High
 * Story Points: 5
 
 User Sub stories:
-* User should be able to accept and send friend requests at the click of a button.
+* User should be able to follow and unfollow other accounts at the click of a button.
 
 Task Breakdown:
-* Notify user when friend request is received
-* Have option to accept and decline
+* Have follow and unfollow option
+* New follower should appear on the list of followers for a user or disappear from the list if unfollowed
 
 ### User Story 2: Like Posts
 
